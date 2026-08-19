@@ -1,4 +1,3 @@
-````markdown
 # 🛡️ AI-Powered Insider Threat Detection System
 
 An AI-powered prototype for **employee behavior analysis, anomaly detection, and automated insider threat risk scoring**.
@@ -43,51 +42,37 @@ Employee Activity Data
    Risk Classification
           ↓
  Security Insights / Alerts
-````
-
----
-
-## 🛠️ Tech Stack
-
-| Category             | Technologies |
-| -------------------- | ------------ |
-| Programming Language | Python       |
-| Web Framework        | Flask        |
-| Data Analysis        | Pandas       |
-| Machine Learning     | Scikit-learn |
-| Database             | SQLite       |
-| Frontend             | HTML, CSS    |
-| Version Control      | Git, GitHub  |
-
----
-
-## ✨ Features
-
-### 1. Employee Behavior Analysis
+🛠️ Tech Stack
+Category	Technologies
+Programming Language	Python
+Web Framework	Flask
+Data Analysis	Pandas
+Machine Learning	Scikit-learn
+Database	SQLite
+Frontend	HTML, CSS
+Version Control	Git, GitHub
+✨ Features
+1. Employee Behavior Analysis
 
 Analyzes employee activity data to identify behavioral patterns and deviations from expected activity.
 
-### 2. Anomaly Detection
+2. Anomaly Detection
 
 Uses machine learning techniques to identify unusual activity that may require further investigation.
 
-### 3. Automated Risk Scoring
+3. Automated Risk Scoring
 
 Generates a risk score based on behavioral and anomaly-related indicators, helping prioritize potentially suspicious activity.
 
-### 4. Web-Based Interface
+4. Web-Based Interface
 
 A Flask-based interface allows activity data to be processed and analyzed through the application.
 
-### 5. Data Storage
+5. Data Storage
 
 Uses SQLite for lightweight and efficient storage of application and analysis data.
 
----
-
-## 📂 Project Structure
-
-```text
+📂 Project Structure
 AI-Insider-Threat-Detection-System/
 │
 ├── app.py
@@ -104,128 +89,82 @@ AI-Insider-Threat-Detection-System/
 ├── notebooks/
 │   └── analysis.ipynb
 └── README.md
-```
-
----
-
-## ⚙️ Installation & Setup
-
-### Prerequisites
-
-* Python 3.x
-* pip
-* Git
-
-### Clone the Repository
-
-```bash
+⚙️ Installation & Setup
+Prerequisites
+Python 3.x
+pip
+Git
+Clone the Repository
 git clone https://github.com/KhushieBrahma/AI-Insider-Threat-Detection-System.git
 cd AI-Insider-Threat-Detection-System
-```
-
-### Create a Virtual Environment
-
-```bash
+Create a Virtual Environment
 python3 -m venv venv
-```
 
 Activate the environment:
 
-**macOS / Linux**
+macOS / Linux
 
-```bash
 source venv/bin/activate
-```
 
-**Windows**
+Windows
 
-```bash
 venv\Scripts\activate
-```
-
-### Install Dependencies
-
-```bash
+Install Dependencies
 pip install -r requirements.txt
-```
-
-### Run the Application
-
-```bash
+Run the Application
 python app.py
-```
 
 Open the local Flask URL displayed in the terminal.
 
----
-
-## 📊 Example Use Cases
+📊 Example Use Cases
 
 The system can be used to analyze activity patterns such as:
 
-* Login frequency
-* Access behavior
-* Unusual activity patterns
-* Resource access
-* Behavioral deviations
-* Risk-related activity indicators
+Login frequency
+Access behavior
+Unusual activity patterns
+Resource access
+Behavioral deviations
+Risk-related activity indicators
 
 These signals can contribute to an overall risk score and help security teams prioritize activities for further investigation.
 
----
+🔐 Security & Privacy
 
-## 🔐 Security & Privacy
+This project is intended for educational and prototyping purposes.
 
-This project is intended for **educational and prototyping purposes**.
-
-* No real employee information is included.
-* No confidential IOCL data is included.
-* No proprietary internal systems are accessed.
-* Sample or synthetic data should be used for demonstrations.
-
----
-
-## 🎯 Project Objectives
+No real employee information is included.
+No confidential IOCL data is included.
+No proprietary internal systems are accessed.
+Sample or synthetic data should be used for demonstrations.
+🎯 Project Objectives
 
 The primary objectives of the project were to:
 
-1. Analyze employee behavioral patterns.
-2. Detect potentially anomalous activity.
-3. Develop an automated risk-scoring mechanism.
-4. Provide security-oriented insights through a web interface.
-5. Demonstrate the application of Python and machine learning in an enterprise environment.
+Analyze employee behavioral patterns.
+Detect potentially anomalous activity.
+Develop an automated risk-scoring mechanism.
+Provide security-oriented insights through a web interface.
+Demonstrate the application of Python and machine learning in an enterprise environment.
+🔮 Future Enhancements
+Real-time employee activity monitoring
+Advanced behavioral profiling
+Explainable AI for risk predictions
+Role-based behavioral baselines
+Real-time security dashboards
+SIEM platform integration
+Automated alert prioritization
+👩‍💻 Author
 
----
-
-## 🔮 Future Enhancements
-
-* Real-time employee activity monitoring
-* Advanced behavioral profiling
-* Explainable AI for risk predictions
-* Role-based behavioral baselines
-* Real-time security dashboards
-* SIEM platform integration
-* Automated alert prioritization
-
----
-
-## 👩‍💻 Author
-
-**Khushie Brahma**
+Khushie Brahma
 
 B.Tech Computer Science & Engineering
 Vellore Institute of Technology, Bhopal
 
-* GitHub: https://github.com/KhushieBrahma
+GitHub: https://github.com/KhushieBrahma
+📌 Internship Context
 
----
-
-## 📌 Internship Context
-
-Developed as part of an **Information Systems Internship at Indian Oil Corporation Limited (IOCL), Bongaigaon Refinery**.
+Developed as part of an Information Systems Internship at Indian Oil Corporation Limited (IOCL), Bongaigaon Refinery.
 
 This repository contains an independent prototype created for demonstration and learning purposes and does not contain confidential company information.
-
-```
-```
 
